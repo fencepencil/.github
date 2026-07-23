@@ -1,25 +1,20 @@
 # FencePencil
 
-**Cloud infrastructure to ship your product.**
+**Custom software, built with you.**
 
-Push your code. We handle the rest — web apps, databases, cron jobs, and infrastructure deployed across AWS, Azure, and GCP with zero config.
+FencePencil is a productized custom-software agency based in Boise, Idaho. Senior engineers work directly with founders and operating teams to design, build, launch, and maintain focused software without the handoffs of a traditional agency.
 
-## What we're building
+## What we build
 
-FencePencil is a deployment platform that gives teams production-ready cloud infrastructure without the complexity. One command to deploy. Any cloud. Any framework.
+- **Web applications** — responsive products, customer experiences, and marketing sites
+- **APIs and integrations** — reliable services that connect the systems a business depends on
+- **Business platforms** — purpose-built operational tools that replace brittle spreadsheets and manual work
+- **Mobile products** — focused mobile experiences backed by production-ready services
+- **Cloud foundations** — pragmatic AWS architecture, delivery automation, and infrastructure as code for the products we build
 
-- **Multi-cloud** — AWS, Azure, and GCP from a single workflow
-- **Zero config** — framework detection, SSL, DNS, and provisioning handled automatically
-- **Infrastructure as code** — Terraform-managed, auditable, and reproducible
-- **Customer isolation** — dedicated infrastructure per customer with shared tooling
+## Work with us
 
-## Repositories
-
-| Repo                            | Description                                           |
-| ------------------------------- | ----------------------------------------------------- |
-| `fencepencil-platform`          | Monorepo — API, dashboard, and marketing site         |
-| `aws-modules`                   | Reusable Terraform modules for AWS                    |
-| `azure-modules`                 | Reusable Terraform modules for Azure                  |
-| `infra-aws`                     | AWS infrastructure environments                       |
-| `customer-infra-aws-template`   | Template for provisioning new customer infrastructure |
-| `customer-bootstrap-aws-remote` | Bootstrap Terraform backend for new AWS accounts      |
+- [Explore our services](https://fencepencil.com/services)
+- [See selected work](https://fencepencil.com/case-studies)
+- [Read our engineering notes](https://fencepencil.com/blog)
+- [Start a project](https://fencepencil.com/contact)
